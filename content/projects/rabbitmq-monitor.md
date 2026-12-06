@@ -8,7 +8,7 @@ img:
 
 ## RabbitMQ Monitor Widget
 
-[](!https://raw.githubusercontent.com/madhur/dashclock-feedly-extension/develop/res/drawable-xhdpi/ic_launcher.png)
+![](https://raw.githubusercontent.com/madhur/dashclock-feedly-extension/develop/res/drawable-xhdpi/ic_launcher.png)
 
 RabbitMQ Monitor Widget allows you to monitor your RabbitMQ queues.
 
