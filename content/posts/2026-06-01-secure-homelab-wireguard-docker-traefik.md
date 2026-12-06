@@ -74,6 +74,8 @@ Before we start, ensure you have:
 - Basic familiarity with Docker Compose
 - Traefik already running (or follow the basic setup below)
 
+Wondering why WireGuard rather than OpenVPN? [This comparison](https://www.ghostshield.ai/learn/wireguard-vs-openvpn) covers speed, security and where OpenVPN still fits.
+
 ### Basic Traefik Setup
 
 If you don't have Traefik running yet, here's a minimal configuration:
